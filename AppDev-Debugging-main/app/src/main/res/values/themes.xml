@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.AppDev_Debugging"
+        parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <!-- Main application theme -->
+    <style name="Theme.AppDev_Debugging"
+        parent="Base.Theme.AppDev_Debugging" />
+
+</resources>
